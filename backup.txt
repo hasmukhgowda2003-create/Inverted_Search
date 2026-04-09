@@ -1,0 +1,14 @@
+**
+#0;Are;1;file1.txt;1;#
+#4;Emertxe;1;file3.txt;1;#
+#6;Good;1;file2.txt;1;#
+#7;Hello;1;file1.txt;1;#
+#7;Hey;1;file1.txt;1;#
+#7;How;1;file1.txt;1;#
+#12;Morning.;1;file2.txt;1;#
+#12;Meet;1;file3.txt;1;#
+#13;Nice;1;file3.txt;1;#
+#19;to;1;file3.txt;1;#
+#19;To;1;file3.txt;1;#
+#22;Welcome;1;file3.txt;1;#
+#24;You.;2;file3.txt;1;file1.txt;1;#
